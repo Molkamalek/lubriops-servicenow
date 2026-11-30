@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>New Demande d\'achat</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Demande d\'achat</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">9ded7fc71960131045651682326bda3a</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:55:23</sys_created_on>
+        <sys_id>6ad6bf9a2fbc1310b10f2c707fa4e359</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Demande d\'achat</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_update_name>sys_wizard_answer_6ad6bf9a2fbc1310b10f2c707fa4e359</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:55:23</sys_updated_on>
+        <table/>
+        <target_url>x_2331848_lubriops_demande_d_achat.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

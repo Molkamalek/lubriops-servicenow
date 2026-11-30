@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="66d6bf9a2fbc1310b10f2c707fa4e32b" extends="task" label="Demande achat" max_length="40" name="x_2331848_lubriops_demande_d_achat" type="collection">
+        <element label="article" max_length="32" name="article" reference="x_2331848_lubriops_article" type="reference"/>
+        <element label="Quantite" max_length="40" name="quantite" type="integer"/>
+        <element label="Centre de cout" max_length="32" name="centre_de_cout" reference="cmn_cost_center" type="reference"/>
+        <element label="Montant estime" max_length="32" name="montant_estime" type="currency2"/>
+        <element label="Date souhaitee" max_length="40" name="date_souhaitee" type="glide_date"/>
+        <element label="Fournisseur" max_length="32" name="fournisseur" reference="core_company" type="reference"/>
+        <element label="N° PO SAP" max_length="40" name="n_po_sap" read_only="true" read_only_option="display_read_only" type="string"/>
+    </element>
+</database>

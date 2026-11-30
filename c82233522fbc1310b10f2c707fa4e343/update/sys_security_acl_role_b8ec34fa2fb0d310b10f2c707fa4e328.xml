@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 09:40:19</sys_created_on>
+        <sys_id>b8ec34fa2fb0d310b10f2c707fa4e328</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_2331848_lubriops.demandeur</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_security_acl display_value="x_2331848_lubriops_demande_d_achat">2bdcf0fa2fb0d310b10f2c707fa4e3e0</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_b8ec34fa2fb0d310b10f2c707fa4e328</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 09:40:19</sys_updated_on>
+        <sys_user_role display_value="x_2331848_lubriops.demandeur" name="x_2331848_lubriops.demandeur">471995a62f785310b10f2c707fa4e389</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

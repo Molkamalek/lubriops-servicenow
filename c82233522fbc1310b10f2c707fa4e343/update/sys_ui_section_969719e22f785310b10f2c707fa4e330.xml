@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Traitement" section_id="969719e22f785310b10f2c707fa4e330" sys_domain="global" table="x_2331848_lubriops_demande_d_achat" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assignment_group</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:58:40</sys_created_on>
+            <sys_id>1bb799e22f785310b10f2c707fa4e3c9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Traitement" display_value="Traitement" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">969719e22f785310b10f2c707fa4e330</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:58:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:58:40</sys_created_on>
+            <sys_id>d3b799e22f785310b10f2c707fa4e3ca</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Traitement" display_value="Traitement" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">969719e22f785310b10f2c707fa4e330</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:58:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>approval</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:58:40</sys_created_on>
+            <sys_id>9fb799e22f785310b10f2c707fa4e3ca</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Traitement" display_value="Traitement" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">969719e22f785310b10f2c707fa4e330</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:58:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>n_po_sap</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:58:40</sys_created_on>
+            <sys_id>5bb799e22f785310b10f2c707fa4e3cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Traitement" display_value="Traitement" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">969719e22f785310b10f2c707fa4e330</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:58:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Traitement</caption>
+            <header>false</header>
+            <name>x_2331848_lubriops_demande_d_achat</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:58:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>969719e22f785310b10f2c707fa4e330</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2331848_lubriops_demande_d_achat</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+            <sys_update_name>sys_ui_section_969719e22f785310b10f2c707fa4e330</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:58:04</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

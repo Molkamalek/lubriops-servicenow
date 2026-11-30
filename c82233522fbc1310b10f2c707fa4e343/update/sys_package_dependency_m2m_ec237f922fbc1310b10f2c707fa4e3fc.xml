@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">95ed7fc71960131045651682326bda36</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:39:08</sys_created_on>
+        <sys_id>ec237f922fbc1310b10f2c707fa4e3fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:39:08</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Détails de l'achat" section_id="8827d9a22f785310b10f2c707fa4e31c" sys_domain="global" table="x_2331848_lubriops_demande_d_achat" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>article</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:57:16</sys_created_on>
+            <sys_id>f26751e22f785310b10f2c707fa4e31c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Détails de l'achat" display_value="Détails de l'achat" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">8827d9a22f785310b10f2c707fa4e31c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:57:16</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>quantite</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:57:16</sys_created_on>
+            <sys_id>be6751e22f785310b10f2c707fa4e31c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Détails de l'achat" display_value="Détails de l'achat" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">8827d9a22f785310b10f2c707fa4e31c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:57:16</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>fournisseur</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:57:17</sys_created_on>
+            <sys_id>7a6751e22f785310b10f2c707fa4e31d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Détails de l'achat" display_value="Détails de l'achat" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">8827d9a22f785310b10f2c707fa4e31c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:57:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>montant_estime</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:57:17</sys_created_on>
+            <sys_id>366751e22f785310b10f2c707fa4e31e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Détails de l'achat" display_value="Détails de l'achat" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">8827d9a22f785310b10f2c707fa4e31c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:57:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>centre_de_cout</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:57:17</sys_created_on>
+            <sys_id>fe6751e22f785310b10f2c707fa4e31e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Détails de l'achat" display_value="Détails de l'achat" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">8827d9a22f785310b10f2c707fa4e31c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:57:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>date_souhaitee</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:57:17</sys_created_on>
+            <sys_id>ba6751e22f785310b10f2c707fa4e31f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Détails de l'achat" display_value="Détails de l'achat" name="x_2331848_lubriops_demande_d_achat" sys_domain="global" view="Default view">8827d9a22f785310b10f2c707fa4e31c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:57:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Détails de l'achat</caption>
+            <header>false</header>
+            <name>x_2331848_lubriops_demande_d_achat</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 16:56:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8827d9a22f785310b10f2c707fa4e31c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2331848_lubriops_demande_d_achat</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+            <sys_update_name>sys_ui_section_8827d9a22f785310b10f2c707fa4e31c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 16:56:00</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

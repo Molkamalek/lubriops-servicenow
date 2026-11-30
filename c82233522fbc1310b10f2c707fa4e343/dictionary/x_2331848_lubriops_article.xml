@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4345ffd62fbc1310b10f2c707fa4e38b" label="Article" max_length="40" name="x_2331848_lubriops_article" type="collection">
+        <element display="true" label="Code article" max_length="40" name="code_article" type="string"/>
+        <element choice="3" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Emballage" sequence="2" value="emballage"/>
+                <element inactive_on_update="false" label="Huile de base" sequence="0" value="huile_de_base"/>
+                <element inactive_on_update="false" label="Additif" sequence="1" value="additif"/>
+                <element inactive_on_update="false" label="Produit fini" sequence="3" value="produit_fini"/>
+            </choice>
+        </element>
+        <element label="Groupe d'achat" max_length="32" name="groupe_d_achat" reference="sys_user_group" type="reference"/>
+        <element choice="3" label="Unite" max_length="40" name="unite" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="IBC" sequence="3" value="ibc"/>
+                <element inactive_on_update="false" label="Kg" sequence="1" value="kg"/>
+                <element inactive_on_update="false" label="Fut" sequence="2" value="fut"/>
+                <element inactive_on_update="false" label="L" sequence="0" value="l"/>
+            </choice>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Designation" max_length="100" name="designation" type="string"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

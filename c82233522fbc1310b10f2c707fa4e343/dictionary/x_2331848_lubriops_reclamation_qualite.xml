@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="94c8f7de2fbc1310b10f2c707fa4e318" extends="task" label="Réclamation qualité" max_length="40" name="x_2331848_lubriops_reclamation_qualite" type="collection">
+        <element label="Action corrective" max_length="40" name="action_corrective" type="journal_input"/>
+        <element label="Produit" max_length="32" name="produit" reference="x_2331848_lubriops_article" type="reference"/>
+        <element choice="3" label="Defaut" max_length="40" name="defaut" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Viscosité" sequence="0" value="viscosit"/>
+                <element inactive_on_update="false" label="Emballage" sequence="1" value="emballage"/>
+            </choice>
+        </element>
+        <element choice="3" label="Gravite" max_length="40" name="gravite" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Moyenne" sequence="1" value="moyenne"/>
+                <element inactive_on_update="false" label="Faible" sequence="0" value="faible"/>
+                <element inactive_on_update="false" label="Critique" sequence="2" value="critique"/>
+            </choice>
+        </element>
+        <element choice="3" label="Type de defaut" max_length="40" name="type_de_defaut" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Étiquetage" sequence="4" value="tiquetage"/>
+                <element inactive_on_update="false" label="Couleur" sequence="1" value="couleur"/>
+                <element inactive_on_update="false" label="Contamination" sequence="2" value="contamination"/>
+                <element inactive_on_update="false" label="Viscosité" sequence="0" value="viscosit"/>
+                <element inactive_on_update="false" label="Emballage" sequence="3" value="emballage"/>
+            </choice>
+        </element>
+        <element label="N° de lot" max_length="40" name="n_de_lot" type="string"/>
+        <element label="Client" max_length="32" name="client" reference="core_company" type="reference"/>
+    </element>
+</database>

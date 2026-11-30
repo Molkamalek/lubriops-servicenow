@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:48:41</sys_created_on>
+        <sys_id>2855b31a2fbc1310b10f2c707fa4e30d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2331848_lubriops_article.x_2331848_lubriops.user</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_security_acl display_value="x_2331848_lubriops_article">ec55731a2fbc1310b10f2c707fa4e3c5</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_2855b31a2fbc1310b10f2c707fa4e30d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:48:41</sys_updated_on>
+        <sys_user_role display_value="x_2331848_lubriops.user" name="x_2331848_lubriops.user">902233522fbc1310b10f2c707fa4e37a</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</application>
+        <file_path/>
+        <instance_id>913f75d6eb3413dce483f459bad0cdc8</instance_id>
+        <instance_name>dev499544</instance_name>
+        <name>sys_security_acl_role_2855b31a2fbc1310b10f2c707fa4e30d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-29 09:48:41</sys_created_on><sys_id>2855b31a2fbc1310b10f2c707fa4e30d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2331848_lubriops_article.x_2331848_lubriops.user</sys_name><sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package><sys_policy/><sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope><sys_security_acl display_value="x_2331848_lubriops_article">ec55731a2fbc1310b10f2c707fa4e3c5</sys_security_acl><sys_update_name>sys_security_acl_role_2855b31a2fbc1310b10f2c707fa4e30d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-29 09:48:41</sys_updated_on><sys_user_role display_value="x_2331848_lubriops.user" name="x_2331848_lubriops.user">902233522fbc1310b10f2c707fa4e37a</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1388507311</payload_hash>
+        <record_name>x_2331848_lubriops_article.x_2331848_lubriops.user</record_name>
+        <reverted_from/>
+        <source>042233522fbc1310b10f2c707fa4e34d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:48:41</sys_created_on>
+        <sys_id>ec55b31a2fbc1310b10f2c707fa4e316</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a226b4f0130000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:48:41</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>ac55b31af7bc1310a6e12719145b4715</update_guid>
+        <update_guid_history>ac55b31af7bc1310a6e12719145b4715:-1388507311</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_2331848_lubriops_article.x_2331848_lubriops.user">3fae7cbe2fb0d310b10f2c707fa4e306</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 09:47:42</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>8e4ad25b857b4ae492a9dac7750520e4</sys_id>
+        <sys_metadata>2855b31a2fbc1310b10f2c707fa4e30d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2331848_lubriops_article.x_2331848_lubriops.user</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_parent display_value="x_2331848_lubriops_article">ec55731a2fbc1310b10f2c707fa4e3c5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_scope_delete display_value="">34e771c0314548f4abcaba2f918e1201</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_2855b31a2fbc1310b10f2c707fa4e30d</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_2855b31a2fbc1310b10f2c707fa4e30d">ec55b31a2fbc1310b10f2c707fa4e316</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 09:47:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_2331848_lubriops.qualite" name="x_2331848_lubriops.qualite">fb3999a62f785310b10f2c707fa4e379</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 17:05:25</sys_created_on>
+        <sys_id>3149d9a62f785310b10f2c707fa4e381</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>fb3999a62f785310b10f2c707fa4e379</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_update_name>sys_embedded_help_role_3149d9a62f785310b10f2c707fa4e381</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 17:05:25</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

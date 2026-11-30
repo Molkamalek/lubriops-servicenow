@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="DELETE">
+        <active>true</active>
+        <answer>Article</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Article</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">9ded7fc71960131045651682326bda3a</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:39:07</sys_created_on>
+        <sys_id>6c237f922fbc1310b10f2c707fa4e3c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Article</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_update_name>sys_wizard_answer_6c237f922fbc1310b10f2c707fa4e3c0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:39:07</sys_updated_on>
+        <table/>
+        <target_url>x_2331848_lubriops_article.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</application>
+        <file_path/>
+        <instance_id>913f75d6eb3413dce483f459bad0cdc8</instance_id>
+        <instance_name>dev499544</instance_name>
+        <name>sys_wizard_answer_6c237f922fbc1310b10f2c707fa4e3c0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer"><sys_wizard_answer action="INSERT_OR_UPDATE"><active>true</active><answer>Article</answer><button_label/><dependent_value/><element/><name>Article</name><next_question/><order>100</order><payload_name/><question display_value="Task" name="Task">9ded7fc71960131045651682326bda3a</question><roles/><script/><sys_class_name>sys_wizard_answer</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-29 09:39:07</sys_created_on><sys_id>6c237f922fbc1310b10f2c707fa4e3c0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Article</sys_name><sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package><sys_policy/><sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope><sys_update_name>sys_wizard_answer_6c237f922fbc1310b10f2c707fa4e3c0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-29 09:39:07</sys_updated_on><table/><target_url>x_2331848_lubriops_article.do</target_url><type>1</type></sys_wizard_answer></record_update>]]></payload>
+        <payload_hash>692196465</payload_hash>
+        <record_name>Article</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:47:36</sys_created_on>
+        <sys_id>e415f7d62fbc1310b10f2c707fa4e3ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a226b3ef9a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:47:36</sys_updated_on>
+        <type>Answer</type>
+        <update_guid>a415f7d6d8bc1310d145262fdd60e7ad</update_guid>
+        <update_guid_history>a415f7d6d8bc1310d145262fdd60e7ad:692196465</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-29 09:47:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_wizard_answer">sys_wizard_answer</sys_db_object>
+        <sys_id>4cf4a6c0e7714627821ad0dd98748b21</sys_id>
+        <sys_metadata>6c237f922fbc1310b10f2c707fa4e3c0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Article</sys_name>
+        <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+        <sys_parent display_value="Task">9ded7fc71960131045651682326bda3a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+        <sys_scope_delete display_value="">34e771c0314548f4abcaba2f918e1201</sys_scope_delete>
+        <sys_update_name>sys_wizard_answer_6c237f922fbc1310b10f2c707fa4e3c0</sys_update_name>
+        <sys_update_version display_value="sys_wizard_answer_6c237f922fbc1310b10f2c707fa4e3c0">e415f7d62fbc1310b10f2c707fa4e3ad</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 09:47:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

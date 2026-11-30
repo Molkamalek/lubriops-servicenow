@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_2331848_lubriops_article" version="2" view="sys_ref_list">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>code_article</element>
+            <list_id display_value="x_2331848_lubriops_article" element="NULL" name="x_2331848_lubriops_article" parent="NULL" relationship="NULL" sys_domain="global" view="670df3431920131045651682326bda19">3109016a2ff45310b10f2c707fa4e3e6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 10:37:01</sys_created_on>
+            <sys_id>3fe989362f34d310b10f2c707fa4e3a2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 10:37:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>designation</element>
+            <list_id display_value="x_2331848_lubriops_article" element="NULL" name="x_2331848_lubriops_article" parent="NULL" relationship="NULL" sys_domain="global" view="670df3431920131045651682326bda19">3109016a2ff45310b10f2c707fa4e3e6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 10:37:09</sys_created_on>
+            <sys_id>7af9c9362f34d310b10f2c707fa4e3af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 10:37:09</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>type</element>
+            <list_id display_value="x_2331848_lubriops_article" element="NULL" name="x_2331848_lubriops_article" parent="NULL" relationship="NULL" sys_domain="global" view="670df3431920131045651682326bda19">3109016a2ff45310b10f2c707fa4e3e6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 10:37:17</sys_created_on>
+            <sys_id>990a05be2ff0d310b10f2c707fa4e34f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 10:37:17</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>unite</element>
+            <list_id display_value="x_2331848_lubriops_article" element="NULL" name="x_2331848_lubriops_article" parent="NULL" relationship="NULL" sys_domain="global" view="670df3431920131045651682326bda19">3109016a2ff45310b10f2c707fa4e3e6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 10:37:34</sys_created_on>
+            <sys_id>d70a4d362f34d310b10f2c707fa4e342</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 10:37:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_2331848_lubriops_article</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-29 15:54:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3109016a2ff45310b10f2c707fa4e3e6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2331848_lubriops_article</sys_name>
+            <sys_package display_value="LubriOps" source="x_2331848_lubriops">c82233522fbc1310b10f2c707fa4e343</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="LubriOps">c82233522fbc1310b10f2c707fa4e343</sys_scope>
+            <sys_update_name>sys_ui_list_x_2331848_lubriops_article_sys_ref_list</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-29 15:54:24</sys_updated_on>
+            <sys_user/>
+            <view display_value="Reference List" name="sys_ref_list">670df3431920131045651682326bda19</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>
